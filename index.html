@@ -2,13 +2,29 @@
 <html>
 <head>
   <meta charset="UTF-8" />
-  <title>Opening Form…</title>
-  <meta http-equiv="refresh" content="0.2; url=https://airtable.com/applQyvRNYh3lm8Br/pagRw6gQyL6gKGp4b/form?prefill_Beam+UID=&prefill_DIMENSIONAL+SKETCH=https%3A%2F%2Fawesomedhave-coder.github.io%2Fdalalsteel%2FNaruto.webp">
+  <title>Opening form…</title>
   <style>
-    body { font-family: Arial; display:flex; align-items:center; justify-content:center; height:100vh; }
+    body { 
+      font-family: Arial;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      height:100vh;
+    }
   </style>
 </head>
 <body>
   <h2>Loading form… please wait</h2>
+
+  <script>
+    // Base Airtable form URL (no params)
+    const airtable = "https://airtable.com/applQyvRNYh3lm8Br/pagRw6gQyL6gKGp4b/form";
+
+    // Pass all query parameters through to Airtable
+    const redirectUrl = airtable + window.location.search;
+
+    // Redirect
+    window.location.replace(redirectUrl);
+  </script>
 </body>
 </html>
